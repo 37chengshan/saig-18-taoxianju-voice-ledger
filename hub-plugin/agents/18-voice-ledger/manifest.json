@@ -1,0 +1,40 @@
+{
+  "id": "18-voice-ledger",
+  "orderNo": "18",
+  "name": "店主语音记账",
+  "subtitle": "口语流水入账、私有账本隔离与备料预测",
+  "panel": "账本与备料台",
+  "placeholder": "口述今日卖面营收与进货支出，或询问明天降温周末怎么备料…",
+  "kubaiIcon": "clock",
+  "oklchHue": 38,
+  "stagePresence": "mascot+orb",
+  "defaultPanelWidth": 700,
+  "panelDefaultOpen": true,
+  "composerCapabilities": {
+    "imagePasteAndDrop": false,
+    "fileImportAccept": [".txt", ".json", ".csv"],
+    "voiceInput": true
+  },
+  "quickStarters": [
+    {
+      "label": "连说卖面与买面入账",
+      "prompt": "今天卖了42碗招牌鱼籽炸酱面，早上进货买了30斤手工面花了180块，帮我拆开记进账本。",
+      "actionType": "prompt"
+    },
+    {
+      "label": "明日降温周末备料",
+      "prompt": "明天武汉降温又是周六，按近30天销量和菜品BOM帮我算算淡水鱼籽、手工碱面和五花肉该备多少斤。",
+      "actionType": "prompt"
+    },
+    {
+      "label": "口语中文数词记支出",
+      "prompt": "买五花肉花了两百五，买淡水鱼籽花了三百二十元，交了这个月水电费三百八十元。",
+      "actionType": "prompt"
+    }
+  ],
+  "rightCanvasComponent": "18-voice-ledger",
+  "redlines": [
+    "账目数据严格绑定店主本人私有账户，未鉴权或跨账户严禁读取、导出或混写任何账目。",
+    "所有金额精确到分并与分项明细核平，备料建议须写明定量依据，禁用夸大及食疗功效词。"
+  ]
+}
